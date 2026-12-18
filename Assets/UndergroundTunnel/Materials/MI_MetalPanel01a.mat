@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:Export3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MI_MetalPanel01a
+  m_Shader: {fileID: 4800000, guid: dac1a000000015473211969427459223, type: 3}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - Material_Texture2D_0:
+        m_Texture: {fileID: 2800000, guid: dac1a000000008363713169717649025, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Material_Texture2D_1:
+        m_Texture: {fileID: 2800000, guid: dac1a000000014212755271998105716, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Material_Texture2D_2:
+        m_Texture: {fileID: 2800000, guid: dac1a000000012275373017283086424, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Material_Texture2D_3:
+        m_Texture: {fileID: 2800000, guid: dac1a000000018195807837882801278, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Material_Texture2D_4:
+        m_Texture: {fileID: 2800000, guid: dac1a000000007766929475897797265, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Material_Texture2D_5:
+        m_Texture: {fileID: 2800000, guid: dac1a000000011477842351883157994, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Material_Texture2D_6:
+        m_Texture: {fileID: 2800000, guid: dac1a000000006883239566922744441, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Material_Texture2D_7:
+        m_Texture: {fileID: 2800000, guid: dac1a000000008839103814011381151, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Material_Texture2D_8:
+        m_Texture: {fileID: 2800000, guid: dac1a000000004268786286645952814, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Material_Texture2D_9:
+        m_Texture: {fileID: 2800000, guid: dac1a000000009693271194581887851, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Material_Texture2D_10:
+        m_Texture: {fileID: 2800000, guid: dac1a000000008403280880954640642, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - Detail_Scale: 8.000000
+    - Detail_Normal_Intensity: 2.000000
+    - Detail_2_Scale: 1.000000
+    - Detail_2_Normal_Intensity: 0.000000
+    - Alpha_Blend_Strength: -0.456145
+    - Wet_Normal_Strength: 1.500000
+    - Slope: 0.750000
+    - Contrast: 1.000000
+    - Wetness_RT_Mask_Contrast: 0.000000
+    - Ripple_Intensity: 0.500000
+    - Ripple_Scale: 100.000000
+    - Dust_Scale: 10.000000
+    - Dust_Blend: 0.000000
+    - Detail_Diffuse_Intensity: 0.000000
+    - Detail_2_Diffuse_Intensity: 0.000000
+    - Wet_Albedo_Multiplier: 0.250000
+    - Dust_Metallic: 0.000000
+    - Wet_Roughness: 0.950000
+    - Dust_Roughness: 1.000000
+    - Alpha_Vertex_Contrast: 2.000000
+    - _DstBlend: 0
+    - _SrcBlend: 1
+    - _UVSec: 0
+    - _ZWrite: 1
+    m_Colors:
+    - _Color: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - SelectionColor: {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}
+    - Base_Color_Tint: {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}
+    - Dust_Colour: {r: 0.875000, g: 0.761535, b: 0.594218, a: 1.000000}
